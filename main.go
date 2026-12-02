@@ -116,7 +116,7 @@ func createRawTransaction(wallet map[string]string) string {
 	ts.EncodeIndex(0, b)
 	rawTxBytes := b.Bytes()
 	rawTxHex := hex.EncodeToString(rawTxBytes)
-	fmt.Printf("rawTxHex: " + rawTxHex) // f86...772
+	fmt.Print("rawTxHex: " + rawTxHex) // f86...772
 	return rawTxHex
 }
 
